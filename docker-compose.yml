@@ -28,6 +28,8 @@ services:
      - "3000:3000"
     depends_on:
      - server
+    stdin_open: true
+    tty: true
     volumes:
      - ./client-site:/app
      - /app/node_modules
